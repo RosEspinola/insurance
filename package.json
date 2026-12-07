@@ -1,0 +1,9 @@
+{
+  "name": "coverph-insurance-system",
+  "version": "1.0.0",
+  "description": "CoverPH Insurance System (JavaScript version, SQLite database)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js"
+  }
+}
